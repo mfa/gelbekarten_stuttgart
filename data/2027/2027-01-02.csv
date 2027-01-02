@@ -41,3 +41,7 @@ first_seen_at_timestamp,first_seen_date,first_seen_weekday,first_seen_hour,categ
 2027-01-02T00:30:38,2027-01-02,6,0,Wilder Müll,Haldenrainstraße,48.831339095035,9.1887472334252
 2027-01-02T07:13:39,2027-01-02,6,7,Kanaldeckel,Vaihinger Markt,48.730479519527,9.1099184181524
 2027-01-02T08:16:24,2027-01-02,6,8,Gefahrenstelle,Immenhofer Straße,48.759415382845,9.17816385736
+2027-01-02T09:14:05,2027-01-02,6,9,Wilder Müll,In der Nähe von Kafkaweg 1/1,48.8408347,9.2137383
+2027-01-02T09:14:05,2027-01-02,6,9,Ampel,In der Nähe von Hessenlauweg 13,48.746628065863,9.1131506832216
+2027-01-02T09:14:05,2027-01-02,6,9,Sonstiges,In der Nähe von Nürnberger Straße 25/1,48.8065693,9.2342763
+2027-01-02T09:14:05,2027-01-02,6,9,Ampel,In der Nähe von Wagenburgstraße 79A,48.780332965145,9.2010676506801
